@@ -346,9 +346,36 @@
 
         .downloads {
             display: flex;
+            flex-direction: column;
             gap: 0.55rem;
             position: relative;
             z-index: 1;
+        }
+
+        .store-row {
+            display: flex;
+            gap: 0.55rem;
+        }
+
+        .btn-smart {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            white-space: nowrap;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 0.75rem 0.8rem;
+            border-radius: 10px;
+            color: #061018;
+            background: var(--accent);
+            border: 1px solid transparent;
+            transition: background 0.25s var(--ease), transform 0.25s var(--ease);
+        }
+
+        .btn-smart:hover {
+            background: #8ad7ff;
+            transform: translateY(-1px);
         }
 
         .btn-store {
@@ -488,14 +515,17 @@
                     <img class="game-logo" src="images/bbjlogo.png" alt="Box Bang Journey" width="88" height="88">
                 </div>
                 <div class="downloads">
-                    <a href="https://play.google.com/store/apps/details?id=com.boxjourney.game" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
-                        Google Play
-                    </a>
-                    <a href="https://apps.apple.com/us/app/box-bang-journey/id6801273781" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
-                        App Store
-                    </a>
+                    <a href="go/box-bang-journey/" class="btn-smart" id="get-boxjourney">Get the App</a>
+                    <div class="store-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.boxjourney.game" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
+                            Google Play
+                        </a>
+                        <a href="https://apps.apple.com/us/app/box-bang-journey/id6801273781" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
+                            App Store
+                        </a>
+                    </div>
                 </div>
             </article>
 
@@ -509,14 +539,17 @@
                     <img class="game-logo" src="images/mflogo.png" alt="Mind Find" width="88" height="88">
                 </div>
                 <div class="downloads">
-                    <a href="https://play.google.com/store/apps/details?id=com.mindfind.game" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
-                        Google Play
-                    </a>
-                    <a href="https://apps.apple.com/tr/app/mind-find/id6774182923" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
-                        App Store
-                    </a>
+                    <a href="go/mind-find/" class="btn-smart" id="get-mindfind">Get the App</a>
+                    <div class="store-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.mindfind.game" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
+                            Google Play
+                        </a>
+                        <a href="https://apps.apple.com/tr/app/mind-find/id6774182923" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
+                            App Store
+                        </a>
+                    </div>
                 </div>
             </article>
 
@@ -530,14 +563,17 @@
                     <img class="game-logo" src="images/bblogo.png" alt="Box Bang" width="88" height="88">
                 </div>
                 <div class="downloads">
-                    <a href="https://play.google.com/store/apps/details?id=com.boxbang.game" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
-                        Google Play
-                    </a>
-                    <a href="https://apps.apple.com/tr/app/box-bang/id6762087022" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
-                        App Store
-                    </a>
+                    <a href="go/box-bang/" class="btn-smart" id="get-boxbang">Get the App</a>
+                    <div class="store-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.boxbang.game" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
+                            Google Play
+                        </a>
+                        <a href="https://apps.apple.com/tr/app/box-bang/id6762087022" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
+                            App Store
+                        </a>
+                    </div>
                 </div>
             </article>
 
@@ -551,14 +587,17 @@
                     <img class="game-logo" src="images/smlogo.png" alt="Stable Miner" width="88" height="88">
                 </div>
                 <div class="downloads">
-                    <a href="https://play.google.com/store/apps/details?id=com.stableminer.game" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
-                        Google Play
-                    </a>
-                    <a href="https://apps.apple.com/tr/app/stable-miner/id6801269073" class="btn-store" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
-                        App Store
-                    </a>
+                    <a href="go/stable-miner/" class="btn-smart" id="get-stableminer">Get the App</a>
+                    <div class="store-row">
+                        <a href="https://play.google.com/store/apps/details?id=com.stableminer.game" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.455 1.455 0 0 1-.226-.814V2.628c0-.31.08-.593.225-.814zM15.208 13.415l2.122 2.122-10.7 6.177 8.578-8.299zm0-2.83L6.63 2.286l10.7 6.177-2.122 2.122zm2.828 2.828l3.182 1.838c.636.367.636 1.002 0 1.369l-3.182 1.838-2.122-2.122 2.122-2.123z"/></svg>
+                            Google Play
+                        </a>
+                        <a href="https://apps.apple.com/tr/app/stable-miner/id6801269073" class="btn-store" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.95 5.54c.64-.78 1.08-1.86.96-2.95-1.01.04-2.22.68-2.93 1.47-.57.62-1.09 1.71-.95 2.78 1.13.09 2.27-.58 2.92-1.3z"/></svg>
+                            App Store
+                        </a>
+                    </div>
                 </div>
             </article>
         </section>
@@ -586,6 +625,7 @@
                 lede: "Crafted puzzle experiences for iOS and Android — precise, playful, and built to last.",
                 gamesHeading: "Selected Games",
                 gamesSub: "Four titles across puzzle, physics, and wordplay.",
+                getApp: "Get the App",
                 stableminer: "A physics-based mining puzzle game where precision meets balance. Launch heavy gems, steady your cart, and claim the gold!",
                 mindfind: "An engaging word-guessing puzzle game featuring Frequency Word, Grid, and Temperature modes with multi-language support.",
                 boxbang: "A fast-paced, colorful puzzle game designed to challenge your reflexes and strategic thinking skills.",
@@ -600,6 +640,7 @@
                 lede: "iOS ve Android için özenle tasarlanmış bulmaca deneyimleri — hassas, eğlenceli ve kalıcı.",
                 gamesHeading: "Seçili Oyunlar",
                 gamesSub: "Bulmaca, fizik ve kelime oyunlarında dört başlık.",
+                getApp: "Uygulamayı İndir",
                 stableminer: "Hassasiyetin dengeyle buluştuğu fizik tabanlı bir madencilik bulmaca oyunu. Ağır cevherleri fırlatın, vagonunuzu dengede tutun ve altınları kapın!",
                 mindfind: "Çoklu dil desteği, Frekans Kelime, Izgara ve Sıcaklık modlarıyla zihninizi zorlayan sürükleyici bir kelime tahmin oyunu.",
                 boxbang: "Reflekslerinizi ve stratejik düşünme becerilerinizi test etmek için tasarlanmış, hızlı tempolu ve renkli bir bulmaca oyunu.",
@@ -617,6 +658,10 @@
             document.getElementById('hero-lede').innerText = t.lede;
             document.getElementById('games-heading').innerText = t.gamesHeading;
             document.getElementById('games-sub').innerText = t.gamesSub;
+            document.getElementById('get-boxjourney').innerText = t.getApp;
+            document.getElementById('get-mindfind').innerText = t.getApp;
+            document.getElementById('get-boxbang').innerText = t.getApp;
+            document.getElementById('get-stableminer').innerText = t.getApp;
             document.getElementById('desc-stableminer').innerText = t.stableminer;
             document.getElementById('desc-mindfind').innerText = t.mindfind;
             document.getElementById('desc-boxbang').innerText = t.boxbang;
