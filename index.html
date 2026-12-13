@@ -615,7 +615,7 @@
             <span aria-hidden="true">·</span>
             <a href="https://www.facebook.com/profile.php?id=61596442353901" target="_blank" rel="noopener">Facebook</a>
         </div>
-        <p><span id="footer-copy">&copy; 2026 Puzzle Craft Game Studio. All rights reserved.</span> · <a href="https://ssanli.github.io/app-ads.txt">app-ads.txt</a></p>
+        <p><span id="footer-copy">&copy; 2026 Puzzle Craft Game Studio. All rights reserved.</span> · <a href="https://ssanli.github.io/app-ads.txt">app-ads.txt</a> · <a href="checkversion/games.json" id="footer-version">Version</a></p>
     </footer>
 
     <script>
@@ -633,6 +633,7 @@
                 privacy: "Privacy Policy",
                 support: "Support",
                 delete: "Delete Account",
+                version: "Version",
                 copy: "© 2026 Puzzle Craft Game Studio. All rights reserved."
             },
             tr: {
@@ -648,6 +649,7 @@
                 privacy: "Gizlilik Politikası",
                 support: "Destek",
                 delete: "Hesap Silme",
+                version: "Versiyon",
                 copy: "© 2026 Puzzle Craft Game Studio. Tüm hakları saklıdır."
             }
         };
@@ -669,6 +671,7 @@
             document.getElementById('footer-privacy').innerText = t.privacy;
             document.getElementById('footer-support').innerText = t.support;
             document.getElementById('footer-delete').innerText = t.delete;
+            document.getElementById('footer-version').innerText = t.version;
             document.getElementById('footer-copy').innerText = t.copy;
 
             document.querySelectorAll('.lang-btn').forEach(btn => {
