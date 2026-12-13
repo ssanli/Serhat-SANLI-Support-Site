@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-13",
+  "games": {
+    "com.boxjourney.game": {
+      "slug": "box-bang-journey",
+      "name": "Box Bang Journey",
+      "ios_app_id": "6801273781",
+      "android": { "latest": 19, "min": 1 },
+      "ios": { "latest": 19, "min": 1 }
+    },
+    "com.mindfind.game": {
+      "slug": "mind-find",
+      "name": "Mind Find",
+      "ios_app_id": "6774182923",
+      "android": { "latest": 26, "min": 1 },
+      "ios": { "latest": 26, "min": 1 }
+    },
+    "com.boxbang.game": {
+      "slug": "box-bang",
+      "name": "Box Bang",
+      "ios_app_id": "6762087022",
+      "android": { "latest": 53, "min": 1 },
+      "ios": { "latest": 52, "min": 1 }
+    }
+  }
+}
