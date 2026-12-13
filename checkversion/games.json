@@ -5,7 +5,7 @@
       "slug": "box-bang-journey",
       "name": "Box Bang Journey",
       "ios_app_id": "6801273781",
-      "android": { "latest": 19, "min": 1 },
+      "android": { "latest": 20, "min": 1 },
       "ios": { "latest": 19, "min": 1 }
     },
     "com.mindfind.game": {
