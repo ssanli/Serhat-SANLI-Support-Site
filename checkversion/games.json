@@ -13,7 +13,7 @@
       "name": "Mind Find",
       "ios_app_id": "6774182923",
       "android": { "latest": 27, "min": 1 },
-      "ios": { "latest": 29, "min": 1 }
+      "ios": { "latest": 27, "min": 1 }
     },
     "com.boxbang.game": {
       "slug": "box-bang",
