@@ -1,4 +1,15 @@
 google.com, pub-3638834067463749, DIRECT, f08c47fec0942fa0
+targetbetter.com, 82228, RESELLER
+verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
+vidoomy.com, 8953515, RESELLER
+conversantmedia.com, 41024, RESELLER, 03113cd04947736d
+copper6.com, 766114, RESELLER
+kidoz.net, 14260, RESELLER, a109366414b7335e
+kidoz.net, 15467, RESELLER, a109366414b7335e
+ogury.com, 065d4ff5-a269-44be-9634-9d4d7af2dfc3, RESELLER
+xandr.com, 7353, RESELLER
+xandr.com, 17779, RESELLER
+xandr.com, 13799, RESELLER
 appnexus.com, 6849, RESELLER
 appnexus.com, 11826, RESELLER, f5ab79cb980f11d1
 appnexus.com, 14230, RESELLER, f5ab79cb980f11d1
@@ -152,14 +163,3 @@ my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 prado.co, 14260, RESELLER
 smartclip.net, 14679, RESELLER
 smartclip.net, 15458, RESELLER
-targetbetter.com, 82228, RESELLER
-verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
-vidoomy.com, 8953515, RESELLER
-conversantmedia.com, 41024, RESELLER, 03113cd04947736d
-copper6.com, 766114, RESELLER
-kidoz.net, 14260, RESELLER, a109366414b7335e
-kidoz.net, 15467, RESELLER, a109366414b7335e
-ogury.com, 065d4ff5-a269-44be-9634-9d4d7af2dfc3, RESELLER
-xandr.com, 7353, RESELLER
-xandr.com, 17779, RESELLER
-xandr.com, 13799, RESELLER
